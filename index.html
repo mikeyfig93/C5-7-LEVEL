@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C-5 Flightline Hub</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<h1>C-5 Flightline Hub</h1>
+<div class="card">
+<h2>Time</h2>
+<div id="zulu"></div>
+<div id="julian"></div>
+</div>
+
+<div class="card">
+<h2>GO81 Quick Reference</h2>
+<ul id="go81"></ul>
+</div>
+
+<div class="card">
+<h2>Fuel Error Lookup</h2>
+<input id="fuelInput" placeholder="ERR 0-9">
+<div id="fuelResult"></div>
+</div>
+
+<div class="card">
+<h2>Aircraft Notes</h2>
+<textarea id="notes" rows="8"></textarea>
+<button onclick="saveNotes()">Save</button>
+</div>
+
+<div class="card">
+<h2>Shift Turnover</h2>
+<textarea id="turnover" rows="8"></textarea>
+<button onclick="saveTurnover()">Save</button>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
